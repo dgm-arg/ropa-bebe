@@ -1,2 +1,10 @@
 *.zip
 .claude/
+
+# Reference material extracted from handoff/template zips (not site code)
+design-system/
+highlights-preview/
+photon-preview/
+
+# Stray editor/PDF artifacts
+*.pdf
