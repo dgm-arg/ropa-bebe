@@ -253,7 +253,14 @@ a { color: inherit; text-decoration: none; }
 .rb-field select:focus, .rb-field input:focus {
   outline: none; border-color: #1a1a1a; box-shadow: 0 0 0 3px rgba(26,26,26,0.08);
 }
-.rb-modal-actions { display: flex; gap: 0.6rem; justify-content: flex-end; margin-top: 1.5rem; }
+.rb-modal-actions {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.5rem;
+  align-items: stretch;
+  margin-top: 1.5rem;
+}
+.rb-modal-actions .rb-btn { width: 100%; justify-content: center; }
 
 /* Color picker (modal) */
 .rb-color-picker { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; padding: 0.55rem 0.6rem; border: 1px solid var(--border); border-radius: 10px; background: #fff; }
